@@ -93,7 +93,7 @@
                                 >
                             </div>
                             <p class="mt-2 text-sm text-gray-500">
-                                支持格式: https://arxiv.org/abs/1706.03762 或 1706.03762 或 hep-th/9901001
+                                支持格式: https://arxiv.org/abs/1706.03762 或 1706.03762 
                             </p>
                         </div>
                         
@@ -342,7 +342,7 @@
                     showLoading();
                     showStatus(`正在准备下载（文件名：${currentFileName}）...`);
                     
-                    const downloadUrl = `https://s2.qiumo.fun/proxy/arxiv/pdf/${currentArxivId}?custom_filename=${encodeURIComponent(currentFileName)}`;
+                    const downloadUrl = `https://your_api.com/proxy/arxiv/pdf/${currentArxivId}?custom_filename=${encodeURIComponent(currentFileName)}`;
                     
                     // 创建隐藏a标签触发下载
                     const a = document.createElement('a');
